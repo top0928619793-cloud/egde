@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Conoce oportunidades de trabajo flexible y consulta cómo presentar tu solicitud.">
+<meta name="theme-color" content="#087a50">
+<title>Trabaja con Flexibilidad | Oportunidades</title>
+<style>
+:root{--green:#07864f;--deep:#07583e;--navy:#142e4b;--text:#33465a;--muted:#647487;--pale:#eaf7ef;--line:#e8eeeb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff}a{text-decoration:none;color:inherit}.wrap{width:min(1140px,calc(100% - 48px));margin:auto}
+header{height:70px;border-bottom:1px solid #edf0ef;background:#fff;display:flex;align-items:center;position:sticky;top:0;z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;color:#123d32;white-space:nowrap}.brand svg{width:35px;height:35px;color:var(--green)}.links{display:flex;gap:32px;align-items:center;font-size:14px;font-weight:700;color:#263c53}.links a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 25px;border-radius:30px;background:var(--green);color:white;font-weight:800;font-size:15px;box-shadow:0 7px 17px #07864f22;transition:.2s}.btn:hover{background:var(--deep);transform:translateY(-2px)}.btn.outline{background:#fff;color:var(--deep);border:1.5px solid var(--green);box-shadow:none}.btn.white{background:#fff;color:var(--green);box-shadow:none}
+.hero{background:linear-gradient(100deg,#f2faf5 0%,#fff 47%,#edf8f1 100%);overflow:hidden}.hero-grid{min-height:355px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}.hero-copy{padding:48px 0}.hero h1{font-size:clamp(38px,4.8vw,58px);line-height:1.06;letter-spacing:-1.8px;color:var(--navy);margin:0 0 18px;font-weight:850}.hero h1 span{color:var(--green)}.hero p{font-size:19px;line-height:1.5;color:#263f59;max-width:550px;margin:0 0 25px;font-weight:600}.actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photo{height:355px;align-self:stretch;position:relative;overflow:hidden}.hero-photo img,.hero-illustration{display:block;width:100%;height:100%;object-fit:cover}.hero-photo:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#f5faf6 0%,transparent 27%)}
+.highlights{border-bottom:1px solid var(--line);border-top:1px solid var(--line);background:white}.highlight-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:20px 0}.highlight{display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 14px;border-right:1px solid #dce5e1;color:var(--navy);font-size:17px;font-weight:800}.highlight:last-child{border:0}.ico{width:43px;height:43px;flex:none;color:var(--green);display:grid;place-items:center}.ico svg{width:32px;height:32px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+section.content{padding:54px 0 24px}.section-title{text-align:center;color:var(--navy);font-size:32px;letter-spacing:-.8px;margin:0 0 28px;font-weight:850}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{display:flex;align-items:center;gap:18px;padding:18px;border-radius:13px;background:#fff;box-shadow:0 5px 20px #132f4810;border:1px solid #f0f3f1;min-height:112px}.card-icon{width:78px;height:78px;flex:none;border-radius:50%;background:#d9f3e3;color:var(--green);display:grid;place-items:center}.card-icon svg{width:38px;height:38px;fill:currentColor;stroke:currentColor}.card h3{font-size:18px;color:var(--navy);margin:0 0 7px}.card p{font-size:14px;line-height:1.4;margin:0;color:#34485c}
+.steps-area{margin-top:24px;background:linear-gradient(100deg,#eaf8ef,#f5fbf7);padding:27px 0 24px}.steps-area .section-title{margin-bottom:20px}.steps{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;gap:12px;align-items:center}.step{display:flex;align-items:center;gap:13px}.num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:850;font-size:23px;flex:none}.stepbox{background:#fff;border-radius:12px;padding:13px 15px;min-height:68px;flex:1}.stepbox strong{display:block;color:var(--navy);font-size:16px;margin-bottom:4px}.stepbox small{color:#43566a;font-size:13px}.arrow{font-size:32px;color:var(--green);font-weight:800;text-align:center}
+.cta{padding:0 0 24px;background:linear-gradient(100deg,#eaf8ef,#f5fbf7)}.cta-box{background:linear-gradient(100deg,#07583e,#07864f);border-radius:14px;padding:25px 34px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#fff}.cta-box h2{font-size:30px;margin:0 0 4px}.cta-box p{margin:0;font-weight:650;font-size:16px}
+.faq{padding:30px 0 38px}.faq .section-title{margin-bottom:18px}.faq-list{display:grid;gap:9px}.faq details{border:1px solid #e7ece9;border-radius:9px;padding:10px 14px;color:var(--navy);font-weight:750}.faq summary{cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"⌄";float:right;font-size:20px}.faq details p{font-size:14px;color:var(--muted);font-weight:400;margin:10px 0 2px}
+footer{background:#064d37;color:#fff;padding:23px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:14px;font-weight:700}.foot-brand{display:flex;align-items:center;gap:9px}.foot-brand svg{width:26px;height:26px}
+@media(max-width:800px){.links{gap:14px}.brand{font-size:16px}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:42px 0 10px}.hero-photo{height:260px;margin:0 -24px}.hero-photo:before{display:none}.highlight{font-size:14px;gap:7px;padding:4px 7px}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:12px}.arrow{display:none}.cta-box{align-items:flex-start;flex-direction:column}.cta-box .btn{width:100%}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}header{height:auto;min-height:66px}.nav{flex-wrap:wrap;padding:12px 0}.links{order:3;width:100%;justify-content:space-between;font-size:12px;gap:8px}.nav>.btn{padding:11px 14px;font-size:12px}.brand{font-size:15px}.brand svg{width:29px}.hero h1{font-size:42px}.hero p{font-size:16px}.actions .btn{width:100%}.highlight-grid{grid-template-columns:repeat(2,1fr);gap:12px 0}.highlight:nth-child(2){border:0}.highlight{justify-content:flex-start}.section-title{font-size:26px}.card{padding:14px}.card-icon{width:65px;height:65px}.cta-box{padding:24px}.cta-box h2{font-size:25px}.foot{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 18 20 5l16 13M9 16v19h22V16M16 35V23h8v12"/></svg>Trabaja con Flexibilidad</a>
+<nav class="links"><a href="#inicio">Inicio</a><a href="#beneficios">Beneficios</a><a href="#proceso">Cómo funciona</a><a href="#preguntas">Preguntas frecuentes</a></nav>
+<a class="btn" href="https://fast.klfms.top/HpvIkl" target="_blank" rel="noopener">Solicitar información</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid"><div class="hero-copy">
+<h1>¡Encuentra una forma de trabajar <span>a tu ritmo!</span></h1>
+<p>Explora nuevas oportunidades de trabajo desde casa, con horarios flexibles y tareas sencillas.</p>
+<div class="actions"><a class="btn" href="https://fast.klfms.top/HpvIkl" target="_blank" rel="noopener">Solicitar ahora <b>›</b></a><a class="btn outline" href="#beneficios">Ver oportunidades <b>›</b></a></div>
+</div><div class="hero-photo" role="img" aria-label="Ilustración de un espacio de trabajo en casa">
+<svg class="hero-illustration" viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbf7"/><stop offset="1" stop-color="#dcefe2"/></linearGradient>
+    <linearGradient id="deskwood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d6a77c"/><stop offset="1" stop-color="#a96f49"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#40596a"/><stop offset="1" stop-color="#142d46"/></linearGradient>
+  </defs>
+  <rect width="760" height="440" fill="url(#wall)"/>
+  <rect x="395" y="0" width="365" height="285" fill="#e8f4ed"/>
+  <rect x="425" y="22" width="300" height="245" rx="8" fill="#fff" opacity=".88"/>
+  <rect x="440" y="36" width="270" height="215" fill="#d9eddf"/>
+  <circle cx="650" cy="82" r="38" fill="#f5d58a"/>
+  <path d="M440 205 Q520 125 590 205 T710 190 V251 H440Z" fill="#9ccaaa"/>
+  <path d="M440 225 Q530 170 600 222 T710 210 V251 H440Z" fill="#69a980"/>
+  <rect x="557" y="22" width="10" height="245" fill="#fff"/>
+  <rect x="425" y="135" width="300" height="9" fill="#fff"/>
+  <rect x="0" y="310" width="760" height="130" fill="#e9f2eb"/>
+  <rect x="0" y="314" width="760" height="20" fill="url(#deskwood)"/>
+  <path d="M0 334 H760 V440 H0Z" fill="#c18c62"/>
+  <path d="M0 355 Q200 330 390 360 T760 350" fill="none" stroke="#d9aa82" stroke-width="4" opacity=".65"/>
+  <path d="M0 399 Q240 378 470 405 T760 395" fill="none" stroke="#a9734f" stroke-width="3" opacity=".35"/>
+  <!-- laptop -->
+  <rect x="330" y="152" width="270" height="160" rx="13" fill="#263d50" transform="skewX(-7)"/>
+  <rect x="342" y="164" width="245" height="135" rx="6" fill="url(#screen)" transform="skewX(-7)"/>
+  <path d="M300 313 L630 313 L665 331 Q665 338 651 338 H278 Q268 335 278 329Z" fill="#d9e0e2"/>
+  <path d="M410 316 H530 L544 326 H397Z" fill="#aab9bd"/>
+  <!-- plant pot -->
+  <path d="M105 268 H170 L161 320 H115Z" fill="#f8f2e7"/>
+  <path d="M137 269 Q110 220 88 206 Q102 195 127 231 Q118 188 137 165 Q153 193 143 231 Q168 194 190 199 Q185 230 148 270Z" fill="#278457"/>
+  <path d="M136 270 Q119 224 111 212 M140 269 Q151 224 174 211" stroke="#80bd91" stroke-width="5" fill="none"/>
+  <!-- mug -->
+  <rect x="210" y="278" width="52" height="38" rx="8" fill="#fffdf8"/>
+  <path d="M262 287 Q287 284 279 304 Q275 314 262 310" fill="none" stroke="#fffdf8" stroke-width="8"/>
+  <ellipse cx="236" cy="278" rx="26" ry="6" fill="#e4e7df"/>
+  <path d="M225 265 Q218 253 227 244 M239 264 Q232 249 241 238" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <!-- notebook and pencil -->
+  <rect x="52" y="350" width="155" height="12" rx="4" fill="#f4f1e8" transform="rotate(-5 52 350)"/>
+  <path d="M78 370 L208 357" stroke="#4e8a69" stroke-width="5" stroke-linecap="round"/>
+</svg>
+</div></div></section>
+<div class="highlights"><div class="wrap highlight-grid">
+<div class="highlight"><span class="ico"><svg viewBox="0 0 32 32"><path d="m3 14 13-10 13 10M7 13v15h18V13M13 28V18h6v10"/></svg></span>Desde casa</div>
+<div class="highlight"><span class="ico"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M16 8v8l6 4"/></svg></span>Flexibilidad</div>
+<div class="highlight"><span class="ico"><svg viewBox="0 0 32 32"><path d="M16 3 4 8v8c0 7 5 11 12 13 7-2 12-6 12-13V8L16 3Z"/><path d="m10 16 4 4 8-9"/></svg></span>Distintas tareas</div>
+<div class="highlight"><span class="ico"><svg viewBox="0 0 32 32"><path d="M16 5v23M5 11h22M8 11l-5 9h10l-5-9ZM24 11l-5 9h10l-5-9ZM11 28h10"/></svg></span>Información clara</div>
+</div></div>
+<section class="content" id="beneficios"><div class="wrap"><h2 class="section-title">Una oportunidad que se adapta a tus necesidades</h2><div class="cards">
+<article class="card"><div class="card-icon"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8h-2v10h-5v-6h-4v6H5V11z"/></svg></div><div><h3>Trabaja desde casa</h3><p>Realiza tus tareas sin salir de tu hogar.</p></div></article>
+<article class="card"><div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 4v6l4 2-1 2-5-3V6z"/></svg></div><div><h3>Horario flexible</h3><p>Organiza tu tiempo como prefieras.</p></div></article>
+<article class="card"><div class="card-icon"><svg viewBox="0 0 24 24"><path d="m12 2 2.8 6 6.6.8-4.8 4.6 1.2 6.6-5.8-3.2-5.8 3.2 1.2-6.6-4.8-4.6L9.2 8z"/></svg></div><div><h3>Sin experiencia</h3><p>Consulta los requisitos de cada oportunidad.</p></div></article>
+</div></div></section>
+<section class="steps-area" id="proceso"><div class="wrap"><h2 class="section-title">¿Cómo puedes empezar?</h2><div class="steps">
+<div class="step"><span class="num">1</span><div class="stepbox"><strong>Conoce las oportunidades</strong><small>Descubre los trabajos disponibles.</small></div></div><div class="arrow">›</div>
+<div class="step"><span class="num">2</span><div class="stepbox"><strong>Solicita ahora</strong><small>Completa el proceso de solicitud.</small></div></div><div class="arrow">›</div>
+<div class="step"><span class="num">3</span><div class="stepbox"><strong>Continúa el proceso</strong><small>Consulta los siguientes pasos.</small></div></div>
+</div></div></section>
+<section class="cta"><div class="wrap"><div class="cta-box"><div><h2>¿Quieres conocer más?</h2><p>Consulta las oportunidades y solicita información hoy mismo.</p></div><a class="btn white" href="https://fast.klfms.top/HpvIkl" target="_blank" rel="noopener">Solicitar información　›</a></div></div></section>
+<section class="faq" id="preguntas"><div class="wrap"><h2 class="section-title">Preguntas frecuentes</h2><div class="faq-list">
+<details><summary>¿Necesito experiencia previa?</summary><p>Los requisitos pueden variar según la oportunidad. Consulta los detalles antes de enviar tu solicitud.</p></details>
+<details><summary>¿Cuánto tiempo debo dedicar al trabajo?</summary><p>El horario y la dedicación dependen de cada vacante. Revisa las condiciones específicas.</p></details>
+<details><summary>¿Cómo puedo conocer más detalles?</summary><p>Utiliza cualquiera de los botones de solicitud para acceder a la página externa con más información.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div class="foot-brand"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m3 14 13-10 13 10M7 13v15h18V13"/></svg>Trabaja con Flexibilidad</div><span>Nuevas oportunidades, un mejor futuro</span><span>© <span id="year"></span></span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
